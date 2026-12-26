@@ -17,13 +17,13 @@ def predict(sizes, slope, intercept):
 
 # 1. Bring over your mean squared error from lesson 1.
 def score(predictions, actuals):
-    return ...
+    return sum((actual - prediction)**2 for (actual, prediction) in zip(predictions,actuals)) / len(predictions)
 
 
 slopes = [10 + 0.5 * i for i in range(27)]  # 10.0, 10.5, ..., 23.0
 
 # 2. Build a list with the score of the line at each slope.
-losses = ...
+losses = [score(predict(sizes, slope, intercept), prices) for slope in slopes]
 
 if losses is ...:
     print("Fill in losses first.")
