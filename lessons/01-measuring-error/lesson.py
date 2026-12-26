@@ -15,8 +15,7 @@ def predict(sizes, slope, intercept):
 
 
 def score(predictions, actuals):
-    return ...
-
+    return sum([print("actual:", actual, "prediction:", prediction) or (actual - prediction)**2 for (prediction, actual) in zip(predictions, actuals)]) / len(predictions)
 
 print("line A:", score(predict(sizes, 16.5, 30), prices))
 print("line B:", score(predict(sizes, 0, 360), prices))
