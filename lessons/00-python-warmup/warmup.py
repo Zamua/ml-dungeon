@@ -32,18 +32,18 @@ def add_pairs(xs, ys):
 
 # Exercise 1: return the height of the line at x.
 def line(x, slope, intercept):
-    return ...
+    return slope*x + intercept
 
 
 # Exercise 2: return the average of a list. len(numbers) gives its length.
 def average(numbers):
-    return ...
+    return sum(numbers) / len(numbers)
 
 
 # Exercise 3: return a list of the line's height at every x in xs.
 # Use your line function.
 def line_all(xs, slope, intercept):
-    return ...
+    return [line(x, slope, intercept) for x in xs]
 
 
 def check(name, got, expected):
