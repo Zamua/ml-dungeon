@@ -32,10 +32,27 @@ def measured_steepness(slope, intercept):
 
 # Return the same two numbers using calculus, with no nudge and no loss_at.
 def exact_steepness(slope, intercept):
-    return ..., ...
+    predictions = predict(sizes, slope, intercept)
+    return sum([2*(prediction - actual) * size for size, prediction, actual in zip(sizes, predictions, prices)]) / len(sizes), sum([2*(prediction - actual) for _, prediction, actual in zip(sizes, predictions, prices)]) / len(sizes)
 
+def descend():
+    slope = 0
+    intercept = 0
+    steps = 1000
+    rate = 0.1
+    for step in range(steps):
+        steep_slope, steep_intercept = exact_steepness(slope, intercept)
+        slope -= rate*steep_slope
+        intercept -= rate*steep_intercept
 
-for slope, intercept in [(0, 0), (100, 50), (164, 32)]:
-    print(f"slope {slope}, intercept {intercept}")
-    print("  measured:", measured_steepness(slope, intercept))
-    print("  exact:   ", exact_steepness(slope, intercept))
+        if step == 99:
+            print(f"step {step+1}  slope {slope}, intercept {intercept}")
+        if step == 999:
+            print(f"step {step+1} slope {slope}, intercept {intercept}")
+descend()
+
+# for slope, intercept in [(0, 0), (100, 50), (164, 32)]:
+#     print(f"slope {slope}, intercept {intercept}")
+#     print("  measured:", measured_steepness(slope, intercept))
+#     print("  exact:   ", exact_steepness(slope, intercept))
+
