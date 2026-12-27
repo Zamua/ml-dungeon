@@ -18,6 +18,6 @@ Learning machine learning by building it, from fitting a line to modern models.
 
 Install [uv](https://docs.astral.sh/uv/), then:
 
-    uv run python lessons/00-python-warmup/warmup.py
+    uv run python lessons/0-python/1-warmup/warmup.py
 
-Lessons live in `lessons/`. Progress is tracked in `PROGRESS.md`.
+Lessons live in `lessons/<part>/<lesson>/`, with parts numbered as in the path above. Lesson 1.2 is the second lesson of part 1. Progress is tracked in `PROGRESS.md`.

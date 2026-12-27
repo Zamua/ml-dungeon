@@ -3,7 +3,7 @@
 Write `score` so that one number summarizes how well predictions match reality.
 Before running, write down which line you expect to win and by how much.
 
-Run: uv run python lessons/01-measuring-error/lesson.py
+Run: uv run python lessons/1-learning/1-measuring-error/lesson.py
 """
 
 sizes = [10, 15, 20, 25, 30]  # hundreds of square feet

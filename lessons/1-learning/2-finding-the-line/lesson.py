@@ -1,7 +1,7 @@
 """Search for a good line instead of being handed one.
 
 The intercept is fixed at 30; only the slope changes.
-Run from the project folder: uv run python lessons/02-finding-the-line/lesson.py
+Run from the project folder: uv run python lessons/1-learning/2-finding-the-line/lesson.py
 """
 
 import matplotlib.pyplot as plt
@@ -15,7 +15,7 @@ def predict(sizes, slope, intercept):
     return [slope * size + intercept for size in sizes]
 
 
-# 1. Bring over your mean squared error from lesson 1.
+# 1. Bring over your mean squared error from lesson 1.1.
 def score(predictions, actuals):
     return sum((actual - prediction)**2 for (actual, prediction) in zip(predictions,actuals)) / len(predictions)
 

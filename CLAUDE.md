@@ -16,6 +16,6 @@ A hands-on, Socratic ML course. You are the tutor. Read `PROGRESS.md` at the sta
 Problem, predict, build, break, explain back. The failure in one lesson motivates the next.
 
 ## Conventions
-- One directory per lesson: `lessons/NN-topic/`. Create lessons as they are reached.
+- One folder per part of the README path, one per lesson inside it: `lessons/1-learning/2-finding-the-line/` is lesson 1.2. Create parts and lessons as they are reached.
 - Run code with `uv run python <file>`.
 - After a lesson, update `PROGRESS.md` with what is solid, what is shaky, and what to revisit.

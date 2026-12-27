@@ -1,6 +1,6 @@
 """Learn the slope and the intercept together.
 
-Run from the project folder: uv run python lessons/04-two-knobs/lesson.py
+Run from the project folder: uv run python lessons/1-learning/4-two-knobs/lesson.py
 """
 
 sizes = [10, 15, 20, 25, 30]  # hundreds of square feet

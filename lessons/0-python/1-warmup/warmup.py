@@ -1,7 +1,7 @@
-"""Just enough Python for lesson 1.
+"""Just enough Python for lesson 1.1.
 
 Read each example, then replace each `...` with your code.
-Run: uv run python lessons/00-python-warmup/warmup.py
+Run: uv run python lessons/0-python/1-warmup/warmup.py
 """
 
 # A list holds values in order. Indexing starts at 0.

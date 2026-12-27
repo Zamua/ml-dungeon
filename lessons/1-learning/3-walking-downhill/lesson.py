@@ -1,7 +1,7 @@
 """Find a good slope without trying them all.
 
 The intercept stays fixed at 30.
-Run from the project folder: uv run python lessons/03-walking-downhill/lesson.py
+Run from the project folder: uv run python lessons/1-learning/3-walking-downhill/lesson.py
 """
 
 sizes = [10, 15, 20, 25, 30]  # hundreds of square feet
